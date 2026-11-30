@@ -18,7 +18,7 @@ packaging==26.3
     # via plotly
 pandas==3.0.6
     # via -r requirements.in
-plotly==7.1.0
+plotly==7.2.0
     # via -r requirements.in
 python-dateutil==2.9.0.post0
     # via pandas
